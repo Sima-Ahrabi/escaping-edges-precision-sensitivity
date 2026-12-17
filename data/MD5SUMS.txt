@@ -1,0 +1,4 @@
+10b37a2f78e870d78406198403ff13d2  BPI Challenge 2017.xes.gz
+6a78c39491498363ce4788e0e8ca75ef  DomesticDeclarations.xes.gz
+b6e9ff00d946f6ad4c91eb6fb550aee4  PermitLog.xes.gz
+b5671166ac71eb20680d3c74616c43d2  Sepsis Cases - Event Log.xes.gz
