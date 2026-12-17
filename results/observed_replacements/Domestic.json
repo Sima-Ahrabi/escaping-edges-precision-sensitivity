@@ -1,0 +1,9 @@
+{
+ "log": "Domestic",
+ "model": "IM",
+ "ell": 50,
+ "N": 5250,
+ "distinct_traces": 75,
+ "largest_change": 0.005450332650189682,
+ "cases_at_least_0.001": 1
+}

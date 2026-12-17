@@ -1,0 +1,9 @@
+{
+ "log": "Sepsis",
+ "model": "IM",
+ "distinct_prefixes": 3218,
+ "shuffled_checked": 3218,
+ "shuffled_mismatches": 0,
+ "single_checked": 200,
+ "single_mismatches": 0
+}

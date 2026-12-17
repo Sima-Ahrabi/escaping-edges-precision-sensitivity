@@ -1,0 +1,30 @@
+[
+ {
+  "log": "Permit",
+  "model": "IM",
+  "ell": 20,
+  "replay_seconds": 10.9,
+  "bound_seconds": 0.369
+ },
+ {
+  "log": "Permit",
+  "model": "IM",
+  "ell": 50,
+  "replay_seconds": 15.3,
+  "bound_seconds": 0.456
+ },
+ {
+  "log": "Permit",
+  "model": "IMf",
+  "ell": 20,
+  "replay_seconds": 22.8,
+  "bound_seconds": 0.168
+ },
+ {
+  "log": "Permit",
+  "model": "IMf",
+  "ell": 50,
+  "replay_seconds": 24.9,
+  "bound_seconds": 0.573
+ }
+]

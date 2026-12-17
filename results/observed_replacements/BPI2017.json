@@ -1,0 +1,9 @@
+{
+ "log": "BPI2017",
+ "model": "IM",
+ "ell": 50,
+ "N": 15755,
+ "distinct_traces": 8572,
+ "largest_change": 0.0004568281297462895,
+ "cases_at_least_0.001": 0
+}

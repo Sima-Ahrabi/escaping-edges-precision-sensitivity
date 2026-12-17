@@ -1,0 +1,650 @@
+[
+ {
+  "log": "Permit",
+  "model": "IM",
+  "ell": 20,
+  "epsilon": 0.1,
+  "N": 3533,
+  "symbols": 50,
+  "scale": 400.0,
+  "P_full": 0.06847119957011696,
+  "P_mapped": 0.07021249721042182,
+  "failures": 5,
+  "error_with_fallback": 0.12261459116401996,
+  "error_with_fallback_se": 0.04091677545555593,
+  "mean_score": 0.048828011494718,
+  "sd_score": 0.0004443258287714131,
+  "error": 0.019643188075398964,
+  "error_se": 0.00011472443567476609,
+  "error_mapped": 0.02138448571570382,
+  "mean_nodes": 10453.6,
+  "attempts": [
+   {
+    "failed": false,
+    "nodes": 16857,
+    "score": 0.048776106382476,
+    "error": 0.019695093187640962,
+    "error_mapped": 0.021436390827945816
+   },
+   {
+    "failed": false,
+    "nodes": 17804,
+    "score": 0.04922346947794989,
+    "error": 0.019247730092167077,
+    "error_mapped": 0.02098902773247193
+   },
+   {
+    "failed": false,
+    "nodes": 5647,
+    "score": 0.048754030546891335,
+    "error": 0.01971716902322563,
+    "error_mapped": 0.021458466663530483
+   },
+   {
+    "failed": false,
+    "nodes": 841,
+    "score": 0.04753816240071252,
+    "error": 0.020933037169404443,
+    "error_mapped": 0.022674334809709297
+   },
+   {
+    "failed": true,
+    "nodes": 29004
+   },
+   {
+    "failed": false,
+    "nodes": 5208,
+    "score": 0.04875158114909227,
+    "error": 0.019719618421024696,
+    "error_mapped": 0.02146091606132955
+   },
+   {
+    "failed": true,
+    "nodes": 22989
+   },
+   {
+    "failed": false,
+    "nodes": 5037,
+    "score": 0.04898392698626023,
+    "error": 0.019487272583856734,
+    "error_mapped": 0.021228570224161587
+   },
+   {
+    "failed": true,
+    "nodes": 22717
+   },
+   {
+    "failed": false,
+    "nodes": 16889,
+    "score": 0.04910066688554052,
+    "error": 0.019370532684576447,
+    "error_mapped": 0.0211118303248813
+   },
+   {
+    "failed": false,
+    "nodes": 11139,
+    "score": 0.04841604470814738,
+    "error": 0.020055154861969585,
+    "error_mapped": 0.021796452502274438
+   },
+   {
+    "failed": false,
+    "nodes": 16218,
+    "score": 0.04882561808799157,
+    "error": 0.019645581482125397,
+    "error_mapped": 0.02138687912243025
+   },
+   {
+    "failed": false,
+    "nodes": 7331,
+    "score": 0.04892102579524878,
+    "error": 0.01955017377486818,
+    "error_mapped": 0.021291471415173034
+   },
+   {
+    "failed": false,
+    "nodes": 7033,
+    "score": 0.04948617779455709,
+    "error": 0.01898502177555987,
+    "error_mapped": 0.020726319415864725
+   },
+   {
+    "failed": false,
+    "nodes": 10256,
+    "score": 0.04866859139863562,
+    "error": 0.019802608171481342,
+    "error_mapped": 0.021543905811786196
+   },
+   {
+    "failed": false,
+    "nodes": 9846,
+    "score": 0.04908203690736072,
+    "error": 0.019389162662756247,
+    "error_mapped": 0.0211304603030611
+   },
+   {
+    "failed": true,
+    "nodes": 22410
+   },
+   {
+    "failed": true,
+    "nodes": 23389
+   },
+   {
+    "failed": false,
+    "nodes": 16642,
+    "score": 0.048720887060351145,
+    "error": 0.01975031250976582,
+    "error_mapped": 0.021491610150070672
+   },
+   {
+    "failed": false,
+    "nodes": 10056,
+    "score": 0.04917184683955494,
+    "error": 0.019299352730562026,
+    "error_mapped": 0.02104065037086688
+   }
+  ]
+ },
+ {
+  "log": "Permit",
+  "model": "IM",
+  "ell": 20,
+  "epsilon": 0.5,
+  "N": 3533,
+  "symbols": 50,
+  "scale": 80.0,
+  "P_full": 0.06847119957011696,
+  "P_mapped": 0.07021249721042182,
+  "failures": 20,
+  "error_with_fallback": 0.43152880042988306,
+  "error_with_fallback_se": 0.0,
+  "attempts": [
+   {
+    "failed": true,
+    "nodes": 27430
+   },
+   {
+    "failed": true,
+    "nodes": 20390
+   },
+   {
+    "failed": true,
+    "nodes": 20365
+   },
+   {
+    "failed": true,
+    "nodes": 22545
+   },
+   {
+    "failed": true,
+    "nodes": 21410
+   },
+   {
+    "failed": true,
+    "nodes": 20353
+   },
+   {
+    "failed": true,
+    "nodes": 23558
+   },
+   {
+    "failed": true,
+    "nodes": 22330
+   },
+   {
+    "failed": true,
+    "nodes": 27646
+   },
+   {
+    "failed": true,
+    "nodes": 21443
+   },
+   {
+    "failed": true,
+    "nodes": 24766
+   },
+   {
+    "failed": true,
+    "nodes": 25008
+   },
+   {
+    "failed": true,
+    "nodes": 20096
+   },
+   {
+    "failed": true,
+    "nodes": 27356
+   },
+   {
+    "failed": true,
+    "nodes": 26084
+   },
+   {
+    "failed": true,
+    "nodes": 22909
+   },
+   {
+    "failed": true,
+    "nodes": 23734
+   },
+   {
+    "failed": true,
+    "nodes": 20766
+   },
+   {
+    "failed": true,
+    "nodes": 23301
+   },
+   {
+    "failed": true,
+    "nodes": 21959
+   }
+  ]
+ },
+ {
+  "log": "Permit",
+  "model": "IM",
+  "ell": 20,
+  "epsilon": 1.0,
+  "N": 3533,
+  "symbols": 50,
+  "scale": 40.0,
+  "P_full": 0.06847119957011696,
+  "P_mapped": 0.07021249721042182,
+  "failures": 20,
+  "error_with_fallback": 0.43152880042988306,
+  "error_with_fallback_se": 0.0,
+  "attempts": [
+   {
+    "failed": true,
+    "nodes": 26941
+   },
+   {
+    "failed": true,
+    "nodes": 28933
+   },
+   {
+    "failed": true,
+    "nodes": 21513
+   },
+   {
+    "failed": true,
+    "nodes": 25324
+   },
+   {
+    "failed": true,
+    "nodes": 27324
+   },
+   {
+    "failed": true,
+    "nodes": 29320
+   },
+   {
+    "failed": true,
+    "nodes": 23764
+   },
+   {
+    "failed": true,
+    "nodes": 22592
+   },
+   {
+    "failed": true,
+    "nodes": 29133
+   },
+   {
+    "failed": true,
+    "nodes": 25013
+   },
+   {
+    "failed": true,
+    "nodes": 22383
+   },
+   {
+    "failed": true,
+    "nodes": 23240
+   },
+   {
+    "failed": true,
+    "nodes": 25089
+   },
+   {
+    "failed": true,
+    "nodes": 24802
+   },
+   {
+    "failed": true,
+    "nodes": 24313
+   },
+   {
+    "failed": true,
+    "nodes": 27513
+   },
+   {
+    "failed": true,
+    "nodes": 26621
+   },
+   {
+    "failed": true,
+    "nodes": 26559
+   },
+   {
+    "failed": true,
+    "nodes": 26620
+   },
+   {
+    "failed": true,
+    "nodes": 23631
+   }
+  ]
+ },
+ {
+  "log": "Permit",
+  "model": "IM",
+  "ell": 50,
+  "epsilon": 0.1,
+  "N": 3533,
+  "symbols": 50,
+  "scale": 1000.0,
+  "P_full": 0.06847119957011696,
+  "P_mapped": 0.06849874063182318,
+  "failures": 15,
+  "error_with_fallback": 0.3339629354004912,
+  "error_with_fallback_se": 0.03878104778212052,
+  "mean_score": 0.027205859257801623,
+  "sd_score": 0.009520928973219654,
+  "error": 0.04126534031231534,
+  "error_se": 0.004257888878613285,
+  "error_mapped": 0.04129288137402155,
+  "mean_nodes": 3.8,
+  "attempts": [
+   {
+    "failed": true,
+    "nodes": 25137
+   },
+   {
+    "failed": true,
+    "nodes": 22271
+   },
+   {
+    "failed": true,
+    "nodes": 20485
+   },
+   {
+    "failed": true,
+    "nodes": 24062
+   },
+   {
+    "failed": false,
+    "nodes": 3,
+    "score": 0.04081632653061224,
+    "error": 0.027654873039504722,
+    "error_mapped": 0.027682414101210938
+   },
+   {
+    "failed": false,
+    "nodes": 7,
+    "score": 0.033714842135734543,
+    "error": 0.03475635743438242,
+    "error_mapped": 0.034783898496088636
+   },
+   {
+    "failed": true,
+    "nodes": 27206
+   },
+   {
+    "failed": true,
+    "nodes": 26636
+   },
+   {
+    "failed": true,
+    "nodes": 24290
+   },
+   {
+    "failed": true,
+    "nodes": 24405
+   },
+   {
+    "failed": true,
+    "nodes": 24754
+   },
+   {
+    "failed": true,
+    "nodes": 26874
+   },
+   {
+    "failed": true,
+    "nodes": 21781
+   },
+   {
+    "failed": false,
+    "nodes": 3,
+    "score": 0.02040816326530612,
+    "error": 0.04806303630481085,
+    "error_mapped": 0.04809057736651706
+   },
+   {
+    "failed": true,
+    "nodes": 24765
+   },
+   {
+    "failed": true,
+    "nodes": 25485
+   },
+   {
+    "failed": true,
+    "nodes": 25043
+   },
+   {
+    "failed": true,
+    "nodes": 21998
+   },
+   {
+    "failed": false,
+    "nodes": 4,
+    "score": 0.020681801092049097,
+    "error": 0.04778939847806787,
+    "error_mapped": 0.04781693953977408
+   },
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.02040816326530612,
+    "error": 0.04806303630481085,
+    "error_mapped": 0.04809057736651706
+   }
+  ]
+ },
+ {
+  "log": "Permit",
+  "model": "IM",
+  "ell": 50,
+  "epsilon": 0.5,
+  "N": 3533,
+  "symbols": 50,
+  "scale": 200.0,
+  "P_full": 0.06847119957011696,
+  "P_mapped": 0.06849874063182318,
+  "failures": 20,
+  "error_with_fallback": 0.43152880042988306,
+  "error_with_fallback_se": 0.0,
+  "attempts": [
+   {
+    "failed": true,
+    "nodes": 23058
+   },
+   {
+    "failed": true,
+    "nodes": 27820
+   },
+   {
+    "failed": true,
+    "nodes": 22033
+   },
+   {
+    "failed": true,
+    "nodes": 23201
+   },
+   {
+    "failed": true,
+    "nodes": 25776
+   },
+   {
+    "failed": true,
+    "nodes": 24484
+   },
+   {
+    "failed": true,
+    "nodes": 22626
+   },
+   {
+    "failed": true,
+    "nodes": 22408
+   },
+   {
+    "failed": true,
+    "nodes": 23566
+   },
+   {
+    "failed": true,
+    "nodes": 23075
+   },
+   {
+    "failed": true,
+    "nodes": 20797
+   },
+   {
+    "failed": true,
+    "nodes": 24216
+   },
+   {
+    "failed": true,
+    "nodes": 27709
+   },
+   {
+    "failed": true,
+    "nodes": 20215
+   },
+   {
+    "failed": true,
+    "nodes": 25296
+   },
+   {
+    "failed": true,
+    "nodes": 22046
+   },
+   {
+    "failed": true,
+    "nodes": 20134
+   },
+   {
+    "failed": true,
+    "nodes": 26274
+   },
+   {
+    "failed": true,
+    "nodes": 28220
+   },
+   {
+    "failed": true,
+    "nodes": 20863
+   }
+  ]
+ },
+ {
+  "log": "Permit",
+  "model": "IM",
+  "ell": 50,
+  "epsilon": 1.0,
+  "N": 3533,
+  "symbols": 50,
+  "scale": 100.0,
+  "P_full": 0.06847119957011696,
+  "P_mapped": 0.06849874063182318,
+  "failures": 20,
+  "error_with_fallback": 0.43152880042988306,
+  "error_with_fallback_se": 0.0,
+  "attempts": [
+   {
+    "failed": true,
+    "nodes": 28420
+   },
+   {
+    "failed": true,
+    "nodes": 24232
+   },
+   {
+    "failed": true,
+    "nodes": 20465
+   },
+   {
+    "failed": true,
+    "nodes": 24076
+   },
+   {
+    "failed": true,
+    "nodes": 20819
+   },
+   {
+    "failed": true,
+    "nodes": 27299
+   },
+   {
+    "failed": true,
+    "nodes": 27262
+   },
+   {
+    "failed": true,
+    "nodes": 28895
+   },
+   {
+    "failed": true,
+    "nodes": 20835
+   },
+   {
+    "failed": true,
+    "nodes": 25948
+   },
+   {
+    "failed": true,
+    "nodes": 22672
+   },
+   {
+    "failed": true,
+    "nodes": 24527
+   },
+   {
+    "failed": true,
+    "nodes": 26277
+   },
+   {
+    "failed": true,
+    "nodes": 28949
+   },
+   {
+    "failed": true,
+    "nodes": 28306
+   },
+   {
+    "failed": true,
+    "nodes": 21786
+   },
+   {
+    "failed": true,
+    "nodes": 27715
+   },
+   {
+    "failed": true,
+    "nodes": 20600
+   },
+   {
+    "failed": true,
+    "nodes": 21070
+   },
+   {
+    "failed": true,
+    "nodes": 29657
+   }
+  ]
+ }
+]

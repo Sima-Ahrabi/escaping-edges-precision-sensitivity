@@ -1,0 +1,9 @@
+{
+ "log": "Domestic",
+ "model": "IMf",
+ "distinct_prefixes": 250,
+ "shuffled_checked": 250,
+ "shuffled_mismatches": 0,
+ "single_checked": 200,
+ "single_mismatches": 0
+}

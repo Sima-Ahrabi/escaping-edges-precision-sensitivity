@@ -1,0 +1,9 @@
+{
+ "log": "BPI2017",
+ "model": "IMf",
+ "distinct_prefixes": 146646,
+ "shuffled_checked": 10000,
+ "shuffled_mismatches": 0,
+ "single_checked": 200,
+ "single_mismatches": 0
+}

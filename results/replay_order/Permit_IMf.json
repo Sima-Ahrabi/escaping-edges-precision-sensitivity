@@ -1,0 +1,9 @@
+{
+ "log": "Permit",
+ "model": "IMf",
+ "distinct_prefixes": 7386,
+ "shuffled_checked": 7386,
+ "shuffled_mismatches": 0,
+ "single_checked": 200,
+ "single_mismatches": 0
+}

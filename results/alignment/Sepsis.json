@@ -1,0 +1,34 @@
+[
+ {
+  "log": "Sepsis",
+  "model": "IM",
+  "ell": 50,
+  "P_alignment_pm4py": 0.19407872296882456,
+  "P_alignment_eq1": 0.1940787229688246,
+  "P_token_pm4py": 0.19407872296882456,
+  "P_alignment_shuffled_cases": 0.19407872296882456,
+  "P_alignment_reversed_cases": 0.19407872296882456,
+  "prefixes": 3055,
+  "prefixes_excluded": 0,
+  "prefixes_with_several_stops": 0,
+  "repeated_searches": 150,
+  "repeated_mismatches": 0,
+  "prefixes_different_from_token": 0
+ },
+ {
+  "log": "Sepsis",
+  "model": "IMf",
+  "ell": 50,
+  "P_alignment_pm4py": 0.22393602160551318,
+  "P_alignment_eq1": 0.22393602160551312,
+  "P_token_pm4py": 0.22393602160551318,
+  "P_alignment_shuffled_cases": 0.22393602160551318,
+  "P_alignment_reversed_cases": 0.22393602160551318,
+  "prefixes": 3055,
+  "prefixes_excluded": 171,
+  "prefixes_with_several_stops": 0,
+  "repeated_searches": 150,
+  "repeated_mismatches": 0,
+  "prefixes_different_from_token": 0
+ }
+]

@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\small\setlength{\tabcolsep}{4pt}
+\caption{IM results. The difference is $|P_\ell-P_{\rm full}|$. Positive values below 0.00005 are marked $<0.00005$. The last six columns give expected absolute errors against $P_{\rm full}$ for the smooth release ($\delta=10^{-6}$) and the global release (pure DP).}
+\label{tab:supp_im}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+ & & & & & \multicolumn{3}{c}{Smooth, $\varepsilon$} & \multicolumn{3}{c}{Global, $\varepsilon$}\\\cmidrule(lr){6-8}\cmidrule(lr){9-11} Log & $\ell$ & $P_{\rm full}$ & $P_\ell$ & Diff. & 0.1 & 0.5 & 1 & 0.1 & 0.5 & 1 \\
+\midrule
+Sepsis & 20 & 0.1914 & 0.2067 & 0.0153 & 0.2453 & 0.0391 & 0.0231 & 0.3812 & 0.1800 & 0.1064 \\
+Sepsis & 50 & 0.1914 & 0.1941 & 0.0027 & 0.3026 & 0.0511 & 0.0259 & 0.4169 & 0.2360 & 0.1485 \\
+Domestic & 20 & 0.3473 & 0.3474 & $<$0.00005 & 0.3011 & 0.0941 & 0.0477 & 0.4750 & 0.3912 & 0.3142 \\
+Domestic & 50 & 0.3473 & 0.3473 & 0 & 0.3109 & 0.1008 & 0.0513 & 0.4767 & 0.3977 & 0.3236 \\
+Permit & 20 & 0.0685 & 0.0702 & 0.0017 & 0.0404 & 0.0092 & 0.0048 & 0.1574 & 0.0454 & 0.0252 \\
+Permit & 50 & 0.0685 & 0.0685 & $<$0.00005 & 0.0489 & 0.0115 & 0.0058 & 0.1922 & 0.0563 & 0.0322 \\
+BPI 2017 & 20 & 0.1425 & 0.1798 & 0.0373 & 0.0862 & 0.0392 & 0.0374 & 0.4829 & 0.4227 & 0.3628 \\
+BPI 2017 & 50 & 0.1425 & 0.1487 & 0.0062 & 0.0450 & 0.0108 & 0.0074 & 0.4818 & 0.4183 & 0.3557 \\
+\bottomrule
+\end{tabular}
+\end{table}

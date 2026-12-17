@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\small\setlength{\tabcolsep}{4pt}
+\caption{IM sensitivity bounds and running times. $S=S_\beta$ at $\varepsilon=1$ and $\delta=10^{-6}$. The constructed change gives a lower bound on local sensitivity. Replay and bound times are in seconds.}
+\label{tab:diag_im}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+Log & $\ell$ & $k_0$ & $B$ & $D/N$ & $G/N$ & $U_0$ & $S$ & \shortstack{Constructed\\change} & Replay & Bound \\
+\midrule
+Sepsis & 20 & 14 & 320 & 177.2 & 1.000 & 0.00908 & 0.00908 & 0.00559 & 2.7 & 0.030 \\
+Sepsis & 50 & 14 & 800 & 195.5 & 1.000 & 0.01291 & 0.01291 & 0.00506 & 3.9 & 0.042 \\
+Domestic & 20 & 2 & 280 & 43.7 & 0.989 & 0.02384 & 0.02384 & 0.02264 & 0.2 & 0.010 \\
+Domestic & 50 & 2 & 700 & 43.7 & 0.989 & 0.02566 & 0.02566 & 0.02264 & 0.2 & 0.010 \\
+Permit & 20 & 49 & 980 & 566.9 & 1.000 & 0.00225 & 0.00225 & 0.00176 & 10.9 & 0.369 \\
+Permit & 50 & 49 & 2450 & 587.5 & 1.000 & 0.00288 & 0.00288 & 0.00170 & 15.3 & 0.456 \\
+BPI 2017 & 20 & 1 & 500 & 245.9 & 1.000 & 0.00420 & 0.00420 & 0.00407 & 16.8 & 0.164 \\
+BPI 2017 & 50 & 1 & 1250 & 474.7 & 1.000 & 0.00227 & 0.00227 & 0.00211 & 424.5 & 2.542 \\
+\bottomrule
+\end{tabular}
+\end{table}

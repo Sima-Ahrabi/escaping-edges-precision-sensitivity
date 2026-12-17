@@ -1,0 +1,30 @@
+[
+ {
+  "log": "BPI2017",
+  "model": "IM",
+  "ell": 20,
+  "replay_seconds": 16.8,
+  "bound_seconds": 0.164
+ },
+ {
+  "log": "BPI2017",
+  "model": "IM",
+  "ell": 50,
+  "replay_seconds": 424.5,
+  "bound_seconds": 2.542
+ },
+ {
+  "log": "BPI2017",
+  "model": "IMf",
+  "ell": 20,
+  "replay_seconds": 10.3,
+  "bound_seconds": 0.155
+ },
+ {
+  "log": "BPI2017",
+  "model": "IMf",
+  "ell": 50,
+  "replay_seconds": 178.6,
+  "bound_seconds": 0.408
+ }
+]

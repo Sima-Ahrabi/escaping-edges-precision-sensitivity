@@ -1,0 +1,9 @@
+{
+ "log": "Permit",
+ "model": "IM",
+ "ell": 50,
+ "N": 3533,
+ "distinct_traces": 896,
+ "largest_change": 0.0004932843526451736,
+ "cases_at_least_0.001": 0
+}

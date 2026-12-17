@@ -1,0 +1,974 @@
+[
+ {
+  "log": "Sepsis",
+  "model": "IM",
+  "ell": 20,
+  "epsilon": 0.1,
+  "N": 525,
+  "symbols": 17,
+  "scale": 400.0,
+  "P_full": 0.19142505744277175,
+  "P_mapped": 0.20672120749524292,
+  "failures": 0,
+  "error_with_fallback": 0.16642505744277175,
+  "error_with_fallback_se": 0.009377796754335655,
+  "mean_score": 0.024999999999999994,
+  "sd_score": 0.041938782043742844,
+  "error": 0.16642505744277175,
+  "error_se": 0.009377796754335655,
+  "error_mapped": 0.18172120749524295,
+  "mean_nodes": 1.35,
+  "attempts": [
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.1352926360666715
+   },
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.1352926360666715
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.20672120749524292
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.20672120749524292
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.20672120749524292
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.20672120749524292
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.20672120749524292
+   },
+   {
+    "failed": false,
+    "nodes": 3,
+    "score": 0.14285714285714285,
+    "error": 0.048567914585628896,
+    "error_mapped": 0.06386406463810007
+   },
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.1352926360666715
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.20672120749524292
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.20672120749524292
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.20672120749524292
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.20672120749524292
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.20672120749524292
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.20672120749524292
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.20672120749524292
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.20672120749524292
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.20672120749524292
+   },
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.1352926360666715
+   },
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.1352926360666715
+   }
+  ]
+ },
+ {
+  "log": "Sepsis",
+  "model": "IM",
+  "ell": 20,
+  "epsilon": 0.5,
+  "N": 525,
+  "symbols": 17,
+  "scale": 80.0,
+  "P_full": 0.19142505744277175,
+  "P_mapped": 0.20672120749524292,
+  "failures": 0,
+  "error_with_fallback": 0.09878100322392373,
+  "error_with_fallback_se": 0.007056423647873198,
+  "mean_score": 0.092644054218848,
+  "sd_score": 0.03155728590936301,
+  "error": 0.09878100322392373,
+  "error_se": 0.007056423647873198,
+  "error_mapped": 0.1140771532763949,
+  "mean_nodes": 9.1,
+  "attempts": [
+   {
+    "failed": false,
+    "nodes": 6,
+    "score": 0.1355310528029599,
+    "error": 0.05589400463981184,
+    "error_mapped": 0.07119015469228301
+   },
+   {
+    "failed": false,
+    "nodes": 4,
+    "score": 0.07481717393013919,
+    "error": 0.11660788351263256,
+    "error_mapped": 0.13190403356510372
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.20672120749524292
+   },
+   {
+    "failed": false,
+    "nodes": 10,
+    "score": 0.07776288074865409,
+    "error": 0.11366217669411766,
+    "error_mapped": 0.12895832674658883
+   },
+   {
+    "failed": false,
+    "nodes": 8,
+    "score": 0.08149384214358901,
+    "error": 0.10993121529918273,
+    "error_mapped": 0.1252273653516539
+   },
+   {
+    "failed": false,
+    "nodes": 12,
+    "score": 0.09995642100488719,
+    "error": 0.09146863643788455,
+    "error_mapped": 0.10676478649035573
+   },
+   {
+    "failed": false,
+    "nodes": 5,
+    "score": 0.0742434245831297,
+    "error": 0.11718163285964205,
+    "error_mapped": 0.1324777829121132
+   },
+   {
+    "failed": false,
+    "nodes": 12,
+    "score": 0.1362782786263313,
+    "error": 0.05514677881644045,
+    "error_mapped": 0.07044292886891163
+   },
+   {
+    "failed": false,
+    "nodes": 10,
+    "score": 0.11863609796733418,
+    "error": 0.07278895947543756,
+    "error_mapped": 0.08808510952790874
+   },
+   {
+    "failed": false,
+    "nodes": 9,
+    "score": 0.09535141484927281,
+    "error": 0.09607364259349893,
+    "error_mapped": 0.1113697926459701
+   },
+   {
+    "failed": false,
+    "nodes": 7,
+    "score": 0.0734505735583032,
+    "error": 0.11797448388446855,
+    "error_mapped": 0.13327063393693972
+   },
+   {
+    "failed": false,
+    "nodes": 7,
+    "score": 0.07371467428855684,
+    "error": 0.1177103831542149,
+    "error_mapped": 0.1330065332066861
+   },
+   {
+    "failed": false,
+    "nodes": 6,
+    "score": 0.1282903443435076,
+    "error": 0.06313471309926413,
+    "error_mapped": 0.07843086315173531
+   },
+   {
+    "failed": false,
+    "nodes": 4,
+    "score": 0.07457818905517036,
+    "error": 0.11684686838760139,
+    "error_mapped": 0.13214301844007256
+   },
+   {
+    "failed": false,
+    "nodes": 9,
+    "score": 0.09046574632554749,
+    "error": 0.10095931111722425,
+    "error_mapped": 0.11625546116969543
+   },
+   {
+    "failed": false,
+    "nodes": 21,
+    "score": 0.10098697126421326,
+    "error": 0.09043808617855849,
+    "error_mapped": 0.10573423623102966
+   },
+   {
+    "failed": false,
+    "nodes": 10,
+    "score": 0.08809134527919575,
+    "error": 0.103333712163576,
+    "error_mapped": 0.11862986221604717
+   },
+   {
+    "failed": false,
+    "nodes": 13,
+    "score": 0.11737658638193274,
+    "error": 0.074048471060839,
+    "error_mapped": 0.08934462111331018
+   },
+   {
+    "failed": false,
+    "nodes": 16,
+    "score": 0.07878737258462122,
+    "error": 0.11263768485815052,
+    "error_mapped": 0.1279338349106217
+   },
+   {
+    "failed": false,
+    "nodes": 12,
+    "score": 0.13306869463961407,
+    "error": 0.058356362803157674,
+    "error_mapped": 0.07365251285562885
+   }
+  ]
+ },
+ {
+  "log": "Sepsis",
+  "model": "IM",
+  "ell": 20,
+  "epsilon": 1.0,
+  "N": 525,
+  "symbols": 17,
+  "scale": 40.0,
+  "P_full": 0.19142505744277175,
+  "P_mapped": 0.20672120749524292,
+  "failures": 0,
+  "error_with_fallback": 0.07435109519821448,
+  "error_with_fallback_se": 0.0057015344218204105,
+  "mean_score": 0.11707396224455727,
+  "sd_score": 0.0254980370864908,
+  "error": 0.07435109519821448,
+  "error_se": 0.0057015344218204105,
+  "error_mapped": 0.08964724525068564,
+  "mean_nodes": 13.35,
+  "attempts": [
+   {
+    "failed": false,
+    "nodes": 8,
+    "score": 0.12344465048102869,
+    "error": 0.06798040696174305,
+    "error_mapped": 0.08327655701421423
+   },
+   {
+    "failed": false,
+    "nodes": 8,
+    "score": 0.08841548785319098,
+    "error": 0.10300956958958077,
+    "error_mapped": 0.11830571964205194
+   },
+   {
+    "failed": false,
+    "nodes": 9,
+    "score": 0.12712568484573217,
+    "error": 0.06429937259703958,
+    "error_mapped": 0.07959552264951075
+   },
+   {
+    "failed": false,
+    "nodes": 7,
+    "score": 0.09942555387568325,
+    "error": 0.0919995035670885,
+    "error_mapped": 0.10729565361955967
+   },
+   {
+    "failed": false,
+    "nodes": 7,
+    "score": 0.09592980199810337,
+    "error": 0.09549525544466837,
+    "error_mapped": 0.11079140549713955
+   },
+   {
+    "failed": false,
+    "nodes": 5,
+    "score": 0.07433200627817133,
+    "error": 0.11709305116460042,
+    "error_mapped": 0.1323892012170716
+   },
+   {
+    "failed": false,
+    "nodes": 24,
+    "score": 0.1203984202794306,
+    "error": 0.07102663716334115,
+    "error_mapped": 0.08632278721581232
+   },
+   {
+    "failed": false,
+    "nodes": 22,
+    "score": 0.11650043630196227,
+    "error": 0.07492462114080947,
+    "error_mapped": 0.09022077119328065
+   },
+   {
+    "failed": false,
+    "nodes": 12,
+    "score": 0.08894784959456112,
+    "error": 0.10247720784821063,
+    "error_mapped": 0.1177733579006818
+   },
+   {
+    "failed": false,
+    "nodes": 10,
+    "score": 0.08439346208678378,
+    "error": 0.10703159535598797,
+    "error_mapped": 0.12232774540845914
+   },
+   {
+    "failed": false,
+    "nodes": 9,
+    "score": 0.08994192067498145,
+    "error": 0.10148313676779029,
+    "error_mapped": 0.11677928682026147
+   },
+   {
+    "failed": false,
+    "nodes": 14,
+    "score": 0.13865025975904993,
+    "error": 0.052774797683721814,
+    "error_mapped": 0.06807094773619299
+   },
+   {
+    "failed": false,
+    "nodes": 15,
+    "score": 0.11969436216328933,
+    "error": 0.07173069527948242,
+    "error_mapped": 0.0870268453319536
+   },
+   {
+    "failed": false,
+    "nodes": 27,
+    "score": 0.1297703464288318,
+    "error": 0.061654711013939933,
+    "error_mapped": 0.07695086106641111
+   },
+   {
+    "failed": false,
+    "nodes": 33,
+    "score": 0.1368781730463616,
+    "error": 0.054546884396410145,
+    "error_mapped": 0.06984303444888132
+   },
+   {
+    "failed": false,
+    "nodes": 11,
+    "score": 0.15010929940500253,
+    "error": 0.04131575803776921,
+    "error_mapped": 0.05661190809024039
+   },
+   {
+    "failed": false,
+    "nodes": 11,
+    "score": 0.16414207036591943,
+    "error": 0.02728298707685231,
+    "error_mapped": 0.042579137129323485
+   },
+   {
+    "failed": false,
+    "nodes": 12,
+    "score": 0.15869737612246787,
+    "error": 0.032727681320303875,
+    "error_mapped": 0.04802383137277505
+   },
+   {
+    "failed": false,
+    "nodes": 14,
+    "score": 0.10919613844435483,
+    "error": 0.08222891899841692,
+    "error_mapped": 0.09752506905088809
+   },
+   {
+    "failed": false,
+    "nodes": 9,
+    "score": 0.1254859448862391,
+    "error": 0.06593911255653265,
+    "error_mapped": 0.08123526260900382
+   }
+  ]
+ },
+ {
+  "log": "Sepsis",
+  "model": "IM",
+  "ell": 50,
+  "epsilon": 0.1,
+  "N": 525,
+  "symbols": 17,
+  "scale": 1000.0,
+  "P_full": 0.19142505744277175,
+  "P_mapped": 0.1940787229688246,
+  "failures": 0,
+  "error_with_fallback": 0.17356791458562887,
+  "error_with_fallback_se": 0.00878646307708289,
+  "mean_score": 0.017857142857142856,
+  "sd_score": 0.03929425744429863,
+  "error": 0.17356791458562887,
+  "error_se": 0.00878646307708289,
+  "error_mapped": 0.17622158011168176,
+  "mean_nodes": 1.25,
+  "attempts": [
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.12265015154025319
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 3,
+    "score": 0.14285714285714285,
+    "error": 0.048567914585628896,
+    "error_mapped": 0.051221580111681764
+   },
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.12265015154025319
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.12265015154025319
+   }
+  ]
+ },
+ {
+  "log": "Sepsis",
+  "model": "IM",
+  "ell": 50,
+  "epsilon": 0.5,
+  "N": 525,
+  "symbols": 17,
+  "scale": 200.0,
+  "P_full": 0.19142505744277175,
+  "P_mapped": 0.1940787229688246,
+  "failures": 0,
+  "error_with_fallback": 0.12991290723425256,
+  "error_with_fallback_se": 0.011041856488378663,
+  "mean_score": 0.06379821589281345,
+  "sd_score": 0.05530091920361386,
+  "error": 0.12991290723425256,
+  "error_se": 0.011041856488378663,
+  "error_mapped": 0.13230120620770017,
+  "mean_nodes": 2.6,
+  "attempts": [
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.12265015154025319
+   },
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.12265015154025319
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.12265015154025319
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 3,
+    "score": 0.14285714285714285,
+    "error": 0.048567914585628896,
+    "error_mapped": 0.051221580111681764
+   },
+   {
+    "failed": false,
+    "nodes": 13,
+    "score": 0.07731277259523031,
+    "error": 0.11411228484754143,
+    "error_mapped": 0.1167659503735943
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.12265015154025319
+   },
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.12265015154025319
+   },
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.12265015154025319
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 3,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.12265015154025319
+   },
+   {
+    "failed": false,
+    "nodes": 4,
+    "score": 0.21428571428571427,
+    "error": 0.02286065684294253,
+    "error_mapped": 0.02020699131688966
+   },
+   {
+    "failed": false,
+    "nodes": 3,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.12265015154025319
+   },
+   {
+    "failed": false,
+    "nodes": 4,
+    "score": 0.12722297383246722,
+    "error": 0.06420208361030452,
+    "error_mapped": 0.06685574913635739
+   },
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.12265015154025319
+   },
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.12265015154025319
+   }
+  ]
+ },
+ {
+  "log": "Sepsis",
+  "model": "IM",
+  "ell": 50,
+  "epsilon": 1.0,
+  "N": 525,
+  "symbols": 17,
+  "scale": 100.0,
+  "P_full": 0.19142505744277175,
+  "P_mapped": 0.1940787229688246,
+  "failures": 0,
+  "error_with_fallback": 0.11107170823671073,
+  "error_with_fallback_se": 0.00768958553554833,
+  "mean_score": 0.080353349206061,
+  "sd_score": 0.034388871952570385,
+  "error": 0.11107170823671073,
+  "error_se": 0.00768958553554833,
+  "error_mapped": 0.11372537376276362,
+  "mean_nodes": 6.25,
+  "attempts": [
+   {
+    "failed": false,
+    "nodes": 6,
+    "score": 0.13702216077637366,
+    "error": 0.05440289666639808,
+    "error_mapped": 0.05705656219245095
+   },
+   {
+    "failed": false,
+    "nodes": 4,
+    "score": 0.0748361871047348,
+    "error": 0.11658887033803694,
+    "error_mapped": 0.11924253586408981
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 10,
+    "score": 0.07801024028601691,
+    "error": 0.11341481715675483,
+    "error_mapped": 0.1160684826828077
+   },
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.12265015154025319
+   },
+   {
+    "failed": false,
+    "nodes": 6,
+    "score": 0.10328436321663971,
+    "error": 0.08814069422613204,
+    "error_mapped": 0.0907943597521849
+   },
+   {
+    "failed": false,
+    "nodes": 9,
+    "score": 0.09624837397003533,
+    "error": 0.09517668347273642,
+    "error_mapped": 0.09783034899878928
+   },
+   {
+    "failed": false,
+    "nodes": 5,
+    "score": 0.07530179863224123,
+    "error": 0.11612325881053051,
+    "error_mapped": 0.11877692433658338
+   },
+   {
+    "failed": false,
+    "nodes": 12,
+    "score": 0.1353639521237611,
+    "error": 0.05606110531901065,
+    "error_mapped": 0.05871477084506352
+   },
+   {
+    "failed": false,
+    "nodes": 10,
+    "score": 0.11713126581236151,
+    "error": 0.07429379163041024,
+    "error_mapped": 0.0769474571564631
+   },
+   {
+    "failed": false,
+    "nodes": 9,
+    "score": 0.09521553058006504,
+    "error": 0.0962095268627067,
+    "error_mapped": 0.09886319238875957
+   },
+   {
+    "failed": false,
+    "nodes": 7,
+    "score": 0.07331096969263706,
+    "error": 0.11811408775013468,
+    "error_mapped": 0.12076775327618755
+   },
+   {
+    "failed": false,
+    "nodes": 1,
+    "score": 0.0,
+    "error": 0.19142505744277175,
+    "error_mapped": 0.1940787229688246
+   },
+   {
+    "failed": false,
+    "nodes": 3,
+    "score": 0.0739598054712204,
+    "error": 0.11746525197155135,
+    "error_mapped": 0.12011891749760421
+   },
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.12265015154025319
+   },
+   {
+    "failed": false,
+    "nodes": 8,
+    "score": 0.0699874898980281,
+    "error": 0.12143756754474365,
+    "error_mapped": 0.12409123307079652
+   },
+   {
+    "failed": false,
+    "nodes": 2,
+    "score": 0.07142857142857142,
+    "error": 0.11999648601420032,
+    "error_mapped": 0.12265015154025319
+   },
+   {
+    "failed": false,
+    "nodes": 4,
+    "score": 0.09234677694473653,
+    "error": 0.09907828049803521,
+    "error_mapped": 0.10173194602408808
+   },
+   {
+    "failed": false,
+    "nodes": 3,
+    "score": 0.07368193579230474,
+    "error": 0.117743121650467,
+    "error_mapped": 0.12039678717651987
+   },
+   {
+    "failed": false,
+    "nodes": 21,
+    "score": 0.09708041953434976,
+    "error": 0.09434463790842199,
+    "error_mapped": 0.09699830343447485
+   }
+  ]
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "log": "Sepsis",
+  "model": "IM",
+  "ell": 20,
+  "replay_seconds": 2.7,
+  "bound_seconds": 0.03
+ },
+ {
+  "log": "Sepsis",
+  "model": "IM",
+  "ell": 50,
+  "replay_seconds": 3.9,
+  "bound_seconds": 0.042
+ },
+ {
+  "log": "Sepsis",
+  "model": "IMf",
+  "ell": 20,
+  "replay_seconds": 2.3,
+  "bound_seconds": 0.031
+ },
+ {
+  "log": "Sepsis",
+  "model": "IMf",
+  "ell": 50,
+  "replay_seconds": 3.6,
+  "bound_seconds": 0.038
+ }
+]

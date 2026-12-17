@@ -1,0 +1,9 @@
+{
+ "log": "Sepsis",
+ "model": "IM",
+ "ell": 50,
+ "N": 525,
+ "distinct_traces": 446,
+ "largest_change": 0.0008056958889963717,
+ "cases_at_least_0.001": 0
+}
