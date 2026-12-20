@@ -103,14 +103,16 @@ def table_accuracy(results):
                      *[four(total_error(r50, "smooth", e)) for e in EPSILONS],
                      four(total_error(r50, "global", "1.0"))])
     return latex(
-        r"Inductive Miner with threshold zero (IM). Columns 20 and 50 show "
-        r"$|P_\ell-P_{\rm full}|$ at each length limit. The last four columns "
-        r"give expected absolute error against $P_{\rm full}$ at $\ell=50$. "
+        r"Inductive Miner with threshold zero (IM). Shortening error is "
+        r"$|P_\ell-P_{\rm full}|$ at each length limit $\ell$. The last four "
+        r"columns give the total expected absolute error against $P_{\rm full}$ "
+        r"at $\ell=50$. "
         r"Smooth uses $\delta=10^{-6}$ and global uses pure DP.",
         "main", "lrrrrrrrr",
-        r" & & & \multicolumn{2}{c}{Length limit} & \multicolumn{3}{c}{Smooth,"
-        r" $\varepsilon$} & Global \\\cmidrule(lr){4-5}\cmidrule(lr){6-8} Log "
-        r"& $N$ & $P_{\rm full}$ & 20 & 50 & 0.1 & 0.5 & 1 & $\varepsilon=1$",
+        r" & & & \multicolumn{2}{c}{Shortening error} & \multicolumn{3}{c}"
+        r"{Smooth, $\varepsilon$} & Global \\\cmidrule(lr){4-5}"
+        r"\cmidrule(lr){6-8} Log & $N$ & $P_{\rm full}$ & $\ell=20$ & "
+        r"$\ell=50$ & 0.1 & 0.5 & 1 & $\varepsilon=1$",
         rows, r"\small")
 
 
@@ -122,15 +124,20 @@ def table_tree(results):
             tree = next(t for t in results.trees if t["log"] == log
                         and t["ell"] == 50 and t["epsilon"] == float(e))
             smooth = total_error(results.accuracy[log, "IM", 50], "smooth", e)
-            cells += [four(smooth), with_error(tree["error_with_fallback"],
-                                               tree["error_with_fallback_se"])]
+            cell = with_error(tree["error_with_fallback"],
+                              tree["error_with_fallback_se"])
+            if tree["failures"] == len(tree["attempts"]):
+                cell += r"$^\dagger$"   # every attempt returned the fallback
+            cells += [four(smooth), cell]
         rows.append(cells)
     return latex(
         r"Absolute error against $P_{\rm full}$ (IM, $\ell=50$). Smooth gives "
         r"the exact expected error under approximate DP. Tree gives the mean "
-        r"(standard error) for 20 attempts under pure DP, including the "
-        r"fallback of 0.5. Only Permit had failures, with 15, 20 and 20 failed "
-        r"attempts for $\varepsilon=0.1$, $0.5$ and~$1$.",
+        r"(standard error) over 20 attempts under pure DP. An attempt that "
+        r"exceeded 20,000 nodes returned the fallback score 0.5. On Permit, 15 "
+        r"of 20 attempts exceeded the limit at $\varepsilon=0.1$, and all 20 "
+        r"did at $\varepsilon=0.5$ and~$1$. $^\dagger$Every attempt returned "
+        r"0.5, so the standard error is zero.",
         "npt", "lrrrrrr",
         r" & \multicolumn{2}{c}{$\varepsilon=0.1$} & \multicolumn{2}{c}"
         r"{$\varepsilon=0.5$} & \multicolumn{2}{c}{$\varepsilon=1$}\\"

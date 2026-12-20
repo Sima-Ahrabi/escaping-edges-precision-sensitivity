@@ -1,7 +1,7 @@
 \begin{table}[htbp]
 \centering
 \footnotesize\setlength{\tabcolsep}{4pt}
-\caption{Absolute error against $P_{\rm full}$ (IM, $\ell=50$). Smooth gives the exact expected error under approximate DP. Tree gives the mean (standard error) for 20 attempts under pure DP, including the fallback of 0.5. Only Permit had failures, with 15, 20 and 20 failed attempts for $\varepsilon=0.1$, $0.5$ and~$1$.}
+\caption{Absolute error against $P_{\rm full}$ (IM, $\ell=50$). Smooth gives the exact expected error under approximate DP. Tree gives the mean (standard error) over 20 attempts under pure DP. An attempt that exceeded 20,000 nodes returned the fallback score 0.5. On Permit, 15 of 20 attempts exceeded the limit at $\varepsilon=0.1$, and all 20 did at $\varepsilon=0.5$ and~$1$. $^\dagger$Every attempt returned 0.5, so the standard error is zero.}
 \label{tab:npt}
 \begin{tabular}{@{}lrrrrrr@{}}
 \toprule
@@ -9,7 +9,7 @@
 \midrule
 Sepsis & 0.3026 & 0.1736 (0.0088) & 0.0511 & 0.1299 (0.0110) & 0.0259 & 0.1111 (0.0077) \\
 Domestic & 0.3109 & 0.1885 (0.0124) & 0.1008 & 0.1493 (0.0041) & 0.0513 & 0.1267 (0.0046) \\
-Permit & 0.0489 & 0.3340 (0.0388) & 0.0115 & 0.4315 (0.0000) & 0.0058 & 0.4315 (0.0000) \\
+Permit & 0.0489 & 0.3340 (0.0388) & 0.0115 & 0.4315 (0.0000)$^\dagger$ & 0.0058 & 0.4315 (0.0000)$^\dagger$ \\
 BPI 2017 & 0.0450 & 0.0145 (0.0022) & 0.0108 & 0.0136 (0.0011) & 0.0074 & 0.0123 (0.0013) \\
 \bottomrule
 \end{tabular}

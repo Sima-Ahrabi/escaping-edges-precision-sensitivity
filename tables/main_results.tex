@@ -1,11 +1,11 @@
 \begin{table}[htbp]
 \centering
 \small
-\caption{Inductive Miner with threshold zero (IM). Columns 20 and 50 show $|P_\ell-P_{\rm full}|$ at each length limit. The last four columns give expected absolute error against $P_{\rm full}$ at $\ell=50$. Smooth uses $\delta=10^{-6}$ and global uses pure DP.}
+\caption{Inductive Miner with threshold zero (IM). Shortening error is $|P_\ell-P_{\rm full}|$ at each length limit $\ell$. The last four columns give the total expected absolute error against $P_{\rm full}$ at $\ell=50$. Smooth uses $\delta=10^{-6}$ and global uses pure DP.}
 \label{tab:main}
 \begin{tabular}{@{}lrrrrrrrr@{}}
 \toprule
- & & & \multicolumn{2}{c}{Length limit} & \multicolumn{3}{c}{Smooth, $\varepsilon$} & Global \\\cmidrule(lr){4-5}\cmidrule(lr){6-8} Log & $N$ & $P_{\rm full}$ & 20 & 50 & 0.1 & 0.5 & 1 & $\varepsilon=1$ \\
+ & & & \multicolumn{2}{c}{Shortening error} & \multicolumn{3}{c}{Smooth, $\varepsilon$} & Global \\\cmidrule(lr){4-5}\cmidrule(lr){6-8} Log & $N$ & $P_{\rm full}$ & $\ell=20$ & $\ell=50$ & 0.1 & 0.5 & 1 & $\varepsilon=1$ \\
 \midrule
 Sepsis & 525 & 0.1914 & 0.0153 & 0.0027 & 0.3026 & 0.0511 & 0.0259 & 0.1485 \\
 Domestic & 5,250 & 0.3473 & $<$0.00005 & 0 & 0.3109 & 0.1008 & 0.0513 & 0.3236 \\
