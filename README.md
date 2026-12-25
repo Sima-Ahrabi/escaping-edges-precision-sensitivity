@@ -60,8 +60,8 @@ results are written to `output/`, so the stored results stay unchanged.
 
 | Command | Result |
 |---|---|
-| `python -m experiments.accuracy LOG` | Scores, bounds, expected errors and replay checks (Tables 1, S3, S4, S7, and the bounds in Tables S5 and S6) |
-| `python -m experiments.prefix_tree LOG` | Noisy prefix tree (Tables 2 and S9) |
+| `python -m experiments.accuracy LOG` | Scores, bounds, expected errors and replay checks (Tables 2, S3, S4, S7, and the bounds in Tables S5 and S6) |
+| `python -m experiments.prefix_tree LOG` | Noisy prefix tree (Tables 3 and S9) |
 | `python -m experiments.replacements LOG` | Constructed and observed replacements (Tables S5, S6 and S8). The option `--check` also calculates every observed replacement in full |
 | `python -m experiments.timing LOG` | Running times (Tables S5 and S6) |
 | `python -m experiments.save_splits LOG` | Training and evaluation halves |

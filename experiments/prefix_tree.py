@@ -1,4 +1,4 @@
-"""Comparison with a noisy prefix tree (Table 2, Table S9, Section S6).
+"""Comparison with a noisy prefix tree (Table 3, Table S9, Section S6).
 
 The tree is adapted from Chen, Fung and Desai (2011, arXiv:1112.2020). Each of
 the ell levels gets the budget epsilon / ell. One replacement changes the

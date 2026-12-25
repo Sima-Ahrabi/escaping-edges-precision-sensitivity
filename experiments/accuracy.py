@@ -1,4 +1,4 @@
-"""Exact scores, sensitivity bounds and expected errors (Tables 1, S3-S7).
+"""Exact scores, sensitivity bounds and expected errors (Tables 2, S3-S7).
 
 For each model and length limit, the script computes precision of the full and
 the shortened evaluation traces, the bounds of Section 5, and the exact
